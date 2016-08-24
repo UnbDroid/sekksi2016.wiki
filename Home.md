@@ -8,8 +8,7 @@ Códigos:
       * Bluetooth
          * [[Protocol.h|Protocol.h]]
          * [[Master Bluetooth NXT|Master Bluetooth NXT]]
-         * [[
-         * [[
+         * [[Slave Bluetooth|Slave Bluetooth]]
       * Cabo
          * [[CableCommunication.h|CableCommunication.h]]
          * [[Master Function|Master Function]]
