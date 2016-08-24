@@ -7,7 +7,7 @@ Códigos:
   * Comunicação entre cérebros
       * Bluetooth
          * [[Protocol.h|Protocol.h]]
-         * [[
+         * [[Master Bluetooth NXT|Master Bluetooth NXT]]
          * [[
          * [[
       * Cabo
