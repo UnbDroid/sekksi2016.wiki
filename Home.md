@@ -1,4 +1,4 @@
 Welcome to the sekksi2016 wiki!
 
 Páginas:
-  * [[Planejamento do código|planej-codigo]]
+  * [[Planejamento do código|?]]
