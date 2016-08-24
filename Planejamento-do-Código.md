@@ -14,7 +14,7 @@ A cada vez que o cérebro Executivo for resetado, o cérebro Consultor deverá i
 O cérebro Consultor também terá a função de enviar alertas ao Executivo: de presença de áliens; de presença de obstáculos à frente; e de tempo decorrido.
 
 Comunicação entre cérebros  
-A comunicação entre os cérebros será realizada via bluetooth. Para que as desvantagens do uso de bluetooth sejam supridas, serão necessários muitos testes, uma vez que os códigos no Executivo e Consultor devem estar sincronizados a todo momento.
+A comunicação entre os cérebros será realizada via bluetooth. Para que as desvantagens do uso de bluetooth sejam supridas, serão necessários muitos testes, uma vez que os códigos no Executivo e Consultor devem estar sincronizados a todo momento.  
 Haverá alguns momentos na rodada em que a comunicação entre os cérebros se darão de forma mais intensa. Esses momentos são: seleção de áliens e descarregamento de áliens.
 
 Objetivos do código  
