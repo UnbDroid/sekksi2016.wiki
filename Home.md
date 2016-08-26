@@ -15,4 +15,4 @@ Códigos:
          * [[PIMP Cable|PIMP Cable]]
 
 Mecânica:
-   * 26/08/16
+   * [[Adição de Antena e Estrutura atual|Adição de Antena e Estrutura atual]] 
